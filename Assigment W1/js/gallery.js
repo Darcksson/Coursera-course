@@ -1,5 +1,16 @@
 /*Name this external file gallery.js*/
 
+function loadImages(){
+
+    console.log("Images loaded")
+
+    let images = document.querySelectorAll(".preview")
+
+    for(let i = 0; i < images.length; i++){
+        images[i].setAttribute("tabindex","0");
+    }
+}
+
 function upDate(previewPic){
  /* In this function you should 
     1) change the url for the background image of the div with the id = "image" 
@@ -18,7 +29,7 @@ function upDate(previewPic){
     
     console.log("Alt: " + previewPic.alt);
     console.log("Src: " + previewPic.src);
-    
+
 }
 
 function unDo(){
